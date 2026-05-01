@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BOOK GENIUS</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.1/dist/css/bootstrap.min.css" 
+    rel="stylesheet" 
+    integrity="sha384-iYQeCzEYFbKjA/T2uDLTpkwGzCiq6soy8tYaI1GyVh/UjpbCx/TYkiZhlZB6+fzT"
+     crossorigin="anonymous">
+
+
+    <link rel="stylesheet" href="https://unpkg.com/swiper@8/swiper-bundle.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css"/>
+    <link rel="stylesheet" type="text/css" href="bookView.css">
+    <link href='https://fonts.googleapis.com/css?family=Inter' rel='stylesheet'>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel='stylesheet'>
+    <link href="https://fonts.googleapis.com/css?family=Montserrat:400,500,700,900|Ubuntu:400,500,700" rel="stylesheet">
+    
+    <style>
+      @import url('https://db.onlinewebfonts.com/c/b1f909b1cb3adb801a92229ea92613e1?family=Script+MT+Bold');
+      @import url('https://fonts.googleapis.com/css2?family=Montserrat&display=swap');
+       .maincon{
+        margin-bottom: 200px;
+        justify-content: center;
+       }
+      .book{
+        display: flex;
+        align-items: center;
+        width: 1500px;
+        height: 200px;
+        background-color: #ffffff;
+        border-radius: 30px;
+        margin: 30px;
+        margin-left: 100px;
+        box-shadow: 1px 4px 50px 4px rgba(0, 0, 0, 0.25);
+        }
+        .book:hover{
+            position: relative;
+            width: 1550px;
+            height: 205px;
+        }
+        .img img{
+            width: 120px;
+            margin-left: 50px;
+            border-radius: 20px;
+        }
+        .disc{
+            
+        }
+        .bname{
+            margin-left: 0px;
+            font-family: 'Poppins';
+            font-style: normal;
+            font-weight: 700;
+            font-size: 50px;
+            line-height: 70px;
+            text-align: center;
+            color: #536872;
+            position: relative;
+            bottom: 0px;
+        }
+        .bdisc{
+            font-family: 'Poppins';
+            font-style: normal;
+            font-weight: 600;
+            font-size: 15px;
+            line-height: 24px;
+            color: #708090;
+           margin-left: 100px;
+           margin-right: 100px;
+           position: relative;
+        }
+        .maincon a{
+            text-decoration: none; 
+            color: inherit; 
+            display: block; 
+            height: 100%; 
+        }
+
+
+        .footer{
+            position: fixed;
+            bottom: 0px;
+            width: 100%;
+        }
+    </style>
+  </head>
+  <body>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-u1OknCvxWvY5kfmNBILK2hRnQC3Pr17a+RTT6rIHI7NnikvbZlHgTPOOmMi466C8" crossorigin="anonymous"></script>
+    
+   <header class = "header" id="header">
+    <nav class = "title">
+    <a href="#" class="pinoy" style = "text-decoration: none">BOOK GENIUS <i class="fas fa-book-open"></i> </a>
+    </nav>
+    
+  </header>
+
+    <!-- HEADER NAVBAR -->
+   
+    <div class="choices" id="choices">
+      <nav class="navbar">
+         <a href="homepage.html" style = "text-decoration: none">Home</a>
+         <a href="findbooks.html"  style = "text-decoration: none" >Find Books</a>
+         <a href="bookview.html"  style = "text-decoration: none">Categories</a>
+      </nav>
+   </div>
+   <!--main content -->
+   <div class="maincon">
+
+    <a href="fc1.html">
+      <div class="book">
+          <div class="img">
+           <img src="https://cdn.bookey.app/files/book/1693813925000.png" alt="cover image">
+          </div>
+          <div class="disc">
+            <h1 class="bname">War and Peace</h1>
+            <p class="bdisc">War and Peace is Leo Tolstoy's masterwork, a sweeping narrative of five aristocratic families set against the backdrop of Napoleon's invasion of Russia. It's a vibrant exploration of love, politics, and the human spirit, encapsulating the full spectrum of life's experiences. This epic novel is not just a tale of history, but a profound meditation on the nature of human existence. Reading "War and Peace" is a rite of passage, a journey into the depths of the human heart that will leave you changed. Don't miss the opportunity to experience this timeless classic.</p>
+          </div>
+        </div>
+    </a>
+    <a href="fc2.html">
+      <div class="book">
+          <div class="img">
+           <img src="https://cdn.bookey.app/20230103154938426/20230103155109960.png" alt="cover image">
+          </div>
+          <div class="disc">
+            <h1 class="bname">The Life of Lazarillo de Tormes</h1>
+            <p class="bdisc">The Life of Lazarillo de Tormes is a classic Spanish novel that tells the story of a young boy named Lazarillo, who must navigate the harsh realities of life in Spain during a time of social upheaval and political instability. This novel remains a timeless tale of perseverance and resilience and continues to captivate readers to this day.</p>
+          </div>
+        </div>
+    </a>
+    <a href="fc3.html">
+      <div class="book">
+          <div class="img">
+           <img src="https://cdn.bookey.app/20221113134846006/20221113135156233.png" alt="cover image">
+          </div>
+          <div class="disc">
+            <h1 class="bname">The Little Prince</h1>
+            <p class="bdisc">The Little Prince is a children’s story that touches even the adults’ hearts, as the author said, “All grown-ups were once children.” From the point of view of a pilot, the book recounts the journey of a young prince who travels to Earth from an alien planet. The irony, fantasy, truth, and philosophy embedded in the story have made it one of the most famous children’s books in France and later across the world. It is hailed as one of the most read books after the Bible.</p>
+          </div>
+        </div>
+    </a>
+    <a href="fc4.html">
+      <div class="book">
+          <div class="img">
+           <img src="https://cdn.bookey.app/20221023181240124/20221026131254306.png" alt="cover image">
+          </div>
+          <div class="disc">
+            <h1 class="bname">The Alchemist</h1>
+            <p class="bdisc">A young shepherd named Santiago has a recurring dream, in which he sees a treasure hidden at the Egyptian pyramids. To seek the treasure, the boy sells his sheep and embarks on a strenuous journey, crossing the Sahara Desert. Throughout his trip, he experiences a series of strange encounters. Under the guidance of an alchemist, he reached the pyramids, only to discover where the treasure really was. In the end, he has managed to gain wealth and find his true love, turning the dream he sought all along into reality.</p>
+          </div>
+        </div>
+    </a>
+    <a href="fc5.html">
+      <div class="book">
+          <div class="img">
+           <img src="https://cdn.bookey.app/20211112115358527/20211112115653481.jpg" alt="cover image">
+          </div>
+          <div class="disc">
+            <h1 class="bname">The Great Gatsby</h1>
+            <p class="bdisc">The story unfolds when Nick, a poor worker, accidentally stumbles into the life of lavish millionaire Gatsby. Nick’s distant cousin, Daisy, was the young Gatsby’s sweetheart. Now she is married to someone else. Gatsby life is decadent. Nick discovers Gatsby is still in love with Daisy. Gatsby spends money recklessly to impress her and rekindles their affair. It is an immoral and deceitful liaison, taking place behind Gatsby’s glamorous veneer. Later, Gatsby realizes the relationship cannot simply reset to the way it was. The story ends with a string of tragedies, someone is run over by a car, and the young Gatsby is found dead in his private pool.</p>
+          </div>
+        </div>
+
+   </div>
+   
+   <!-- FOOTER CONTENT-->
+   <section class="foot">
+    <footer class = "footer">
+      <div class = "footerIcons">
+        <a class = "footerIcons" style = 'text-decoration: none'>CONTACT US </a>
+        <a class = "footerIcons" style = 'text-decoration: none'><i class = "fab fa-facebook"></i></a>
+        <a class = "footerIcons" style = 'text-decoration: none'><i class = "fab fa-linkedin"></i></a>
+        <a class = "footerIcons" style = 'text-decoration: none'><i class = "fa-solid fa-envelope"></i></a>
+        
+
+      </div>
+    </footer>
+   </section>
+
+   <!--==================== JS LINK====================-->
+   <script src="https://cdn.lordicon.com/lusqsztk.js"></script>
+   <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+   <script src="https://unpkg.com/swiper@8/swiper-bundle.min.js"></script>
+
+   <!--==================== MAIN JS ====================-->
+  <script type="text/javascript" src="main.js"></script>
+
+
+     
+  </body>
+</html>

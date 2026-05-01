@@ -1,0 +1,22 @@
+function displayMessage(message, color) {
+    const messageElement = document.getElementById("cor");
+    messageElement.innerHTML = message;
+    messageElement.style.color = color;
+
+    setTimeout(() => {
+        messageElement.innerHTML = "";
+    }, 1000);
+}
+function playSound(id) {
+    const sound = document.getElementById(id);
+    sound.play();
+}
+function correct() {
+    playSound('correct');
+    displayMessage("Correct", "green");
+}
+
+function wrong() {
+    playSound('wrong');
+    displayMessage("Wrong", "red");
+}
